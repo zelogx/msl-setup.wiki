@@ -20,13 +20,9 @@ of MSL Setup on existing Proxmox environments.
 ## 📚 How to Read This Wiki
 
 - **If you are considering installation**
-  - → Start with *Impact on Existing Environment*
-
 - **If you are responsible for security or operations review**
-  - → Refer to the section listing *VNet / IPSet / Zone names used by MSL*
-
 - **If you need rollback or recovery procedures**
-  - → See *Case-by-case Recovery Procedures* in the impact document
+  - → Start with *Impact on Existing Environment*
 
 ---
 
