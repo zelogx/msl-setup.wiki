@@ -17,7 +17,7 @@ Below is the installation process I followed.
 
 ### Environment Used
 - **Proxmox 9.0.11**  
-  A large number of VMs were already deployed on vmbr0.
+  **A large number of VMs were already deployed on vmbr0.**
   Internet connectivity is required.
 - **Knowledge of Internet router configuration**  
   Static routes and port forwarding are required during installation.
