@@ -14,7 +14,7 @@ of MSL Setup on existing Proxmox environments.
 
 **English**
 - [Environmental Integrity & System Impact Report (English)](./Environmental-Integrity-&-System-Impact-Report)
-- [Data Sent During Setup (English)](./Privacy-&-Data-Integrity:-The-zelogx%E2%80%90probe-Protocol)
+- [Privacy & Data Integrity: The zelogx‐probe Protocol (English)](./Privacy-&-Data-Integrity:-The-zelogx%E2%80%90probe-Protocol)
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Install Edition](./I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE-%E2%80%93-Install-Edition)
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Use-cases](./I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE:-Use-Cases)
 
