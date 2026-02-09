@@ -5,7 +5,7 @@ The MSL Setup is architected with a **"Non-Destructive First"** philosophy. Ever
 ## Logical Orchestration Flow
 MSL operates through a modular execution chain, ensuring state validation at every step.
 
-\```text
+```text
 01_networkSetup.sh
 ├─ 0101_checkConfigNetwork.sh  # Environmental Discovery + .env Generation + SVG Mapping
 └─ 0102_setupNetwork.sh        # SDN/Firewall/Routing Provisioning + Atomic Backup/Restore
@@ -15,7 +15,7 @@ MSL operates through a modular execution chain, ensuring state validation at eve
 └─ 0202_configurePritunl.sh     # Service Hardening + Automated Security Provisioning
 
 0203_setupSelfCarePortal.sh     # Proxmox RBAC Virtualization (Pools/Groups/Users/ACLs)
-\```
+```
 
 ## Core Safety Principles
 
