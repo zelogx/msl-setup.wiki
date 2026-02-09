@@ -15,7 +15,7 @@ of MSL Setup on existing Proxmox environments.
 **English**
 - [Impact on Existing Environment (English)](./Impact-on-Existing-Environment)
 - [Data Sent During Setup (English)](./Data-Sent-During-Setup)
-- [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Install Edition](.I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE-%E2%80%93-Use-Case-Edition
+- [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Install Edition](./I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE-%E2%80%93-Install-Edition
 
 **Japanese**
 - [既存環境への影響について（日本語）](./既存環境への影響について)
