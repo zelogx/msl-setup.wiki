@@ -7,7 +7,7 @@
 ## 前回は使い道編でした。
 記事の内容は以下を参照してください。
 
-https://qiita.com/masa-555/items/0f58a8c8da93db0ffdeb
+https://github.com/zelogx/msl-setup/wiki/%E8%87%AA%E5%AE%85%E3%81%AEPVE%E3%81%AB%E3%83%9E%E3%83%AB%E3%83%81%E3%83%86%E3%83%8A%E3%83%B3%E3%83%88%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%BD%BF%E3%81%84%E9%81%93%E7%B7%A8
 
 ## 今回は実際のインストール編
 早速ですが、インストール方法です。
