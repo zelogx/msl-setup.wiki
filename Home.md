@@ -13,7 +13,9 @@ of MSL Setup on existing Proxmox environments.
 ## 📌 Key Documents
 
 - 👉 [Impact on Existing Environment (English)](./Impact-on-Existing-Environment)
+- 👉 [Data Sent During Setup (English)](./Data-Sent-During-Setup)
 - 👉 [既存環境への影響について（日本語）](./既存環境への影響について)
+- 👉 [送信される情報について（日本語）](./送信される情報について)
 
 ---
 
