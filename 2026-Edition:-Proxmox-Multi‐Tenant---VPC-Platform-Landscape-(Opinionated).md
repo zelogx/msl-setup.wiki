@@ -1,9 +1,8 @@
-# 2026 Edition: Proxmox Multi-Tenant / VPC Platform Landscape (Opinionated)
 
 > Are you *really* trying to build a carrier-grade cloud on the 1–3 boxes in your homelab?  
-> This page is an opinionated map of the options for building multi-tenant / VPC-like setups on top of Proxmox VE.
+> This post is an opinionated map of the options for building multi-tenant / VPC-like setups on top of Proxmox VE.
 
-This document classifies and organizes solutions for building multi-tenant environments or VPC (Virtual Private Cloud) style setups on Proxmox VE, from a practical, hands-on point of view.
+This post classifies and organizes solutions for building multi-tenant environments or VPC (Virtual Private Cloud) style setups on Proxmox VE, from a practical, hands-on point of view.
 
 > Disclaimer: This is a personal, opinionated classification. Treat it as one data point when designing your own architecture.
 
@@ -13,10 +12,7 @@ This document classifies and organizes solutions for building multi-tenant envir
 
 **Heavyweight tools focused on “public cloud business” — charging, contracts, and customer lifecycle.**
 
-- **Typical tools**:  
-  [WHMCS](https://www.whmcs.com/) (+ Proxmox Module),  
-  [HostBill](https://hostbillapp.com/),  
-  [Blesta](https://www.blesta.com/)
+- **Typical tools**: WHMCS (+ Proxmox Module), HostBill, Blesta  
 - **Target**: Commercial VPS providers  
 - **Network requirements**: Core / spine / leaf switches at datacenter or carrier scale  
 - **Characteristics**:
@@ -32,15 +28,12 @@ This document classifies and organizes solutions for building multi-tenant envir
 
 **Hide the native PVE GUI and expose a simplified VPS portal to end-users.**
 
-- **Typical tools**:  
-  [Virtualizor](https://www.virtualizor.com/),  
-  CloudCaptain,  
-  Proxmox VE Manager (various OSS projects)
+- **Typical tools**: Virtualizor, CloudCaptain, Proxmox VE Manager (various OSS projects)
 - **Target**: Small-scale VPS providers, internal dev environments with self-service
 - **Network requirements**: Enterprise-grade L2/L3 switches
 - **Characteristics**:
   - **Virtualizor**: User-facing panel where customers can reinstall OS, open a VNC console, check resource usage, etc. Designed so that the customer can do almost everything by themselves.
-  - **CloudCaptain**: Multi-hypervisor capable, requires its own agents.
+  - **CloudCaptain**: Multi-hypervisor support. Requires installation of its own agents.
   - **Proxmox VE Manager**: Lightweight OSS portal. Uses the PVE API to offer start/stop and console access for VMs.
 - **Reality**:
   - Network isolation typically depends on how you configure VLANs / physical switches.
@@ -52,8 +45,7 @@ This document classifies and organizes solutions for building multi-tenant envir
 
 **Heavy IaaS extensions that sell “Virtual Datacenters (VDCs)” on top of Proxmox.**
 
-- **Typical tools**:  
-  [MultiPortal](https://multiportal.io/) (Proxmox-centric, vCloud Director-style)
+- **Typical tools**: **MultiPortal** (Proxmox-centric, vCloud Director-style)
 - **Target**: Carriers and large MSPs
 - **Characteristics**:
   - Default three-tier model: `Service Provider → Reseller → Tenant`
@@ -70,9 +62,7 @@ This document classifies and organizes solutions for building multi-tenant envir
 
 **Multi-hypervisor monsters that treat the hypervisor as just another pluggable component.**
 
-- **Typical tools**:  
-  [OpenNebula](https://opennebula.io/),  
-  [Apache CloudStack](https://cloudstack.apache.org/)
+- **Typical tools**: OpenNebula, Apache CloudStack
 - **Target**: Large enterprise private clouds, carrier backends
 - **Characteristics**:
   - Provide their own SDN stack and automatically provision networks.
@@ -100,7 +90,7 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 - **Non-destructive**:
   - Works *next to* your existing VMs.
   - Creates up to 16 isolated tenant segments without touching existing workloads.
-  - The only extra resource overhead is essentially a single Pritunl VM (VPN hub).
+  - The extra resources are mostly for a single Pritunl VM (VPN hub).
 - **Network model**:
   - **Plain home-grade unmanaged L2 switch is enough.**  
   - Proxmox VE’s built-in SDN is pre-configured by the scripts to create L2-isolated tenant networks.
@@ -114,15 +104,8 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 - **Resource controls**:
   - CPU / memory / disk quota support (using native Proxmox constructs; more on the roadmap).
 
----
+GitHub:  
+https://github.com/zelogx/msl-setup  
 
-## Related Resources
-
-- GitHub (MSL Setup):  
-  https://github.com/zelogx/msl-setup  
-
-- Official Website – Quickstart:  
-  https://www.zelogx.com/documents/readme/#quickstart  
-
-- MSL Setup Wiki (this document is part of the Wiki):  
-  https://github.com/zelogx/msl-setup/wiki
+Official Website (Quickstart):  
+https://www.zelogx.com/documents/readme/#quickstart
