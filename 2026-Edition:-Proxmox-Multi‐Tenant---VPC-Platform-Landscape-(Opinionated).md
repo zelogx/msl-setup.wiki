@@ -84,7 +84,7 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 
 ## 5. The Pragmatic Option – MSL Setup: Network-Isolation-First
 
-carving one host into multiple “virtual cells”
+carving one host into multiple “virtual cells”<br>
 
 **“Don’t reinvent a control panel. Just detach the network from the physical LAN properly.”**
 
