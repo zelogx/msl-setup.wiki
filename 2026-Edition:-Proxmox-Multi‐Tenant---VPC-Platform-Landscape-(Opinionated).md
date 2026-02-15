@@ -83,10 +83,10 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 ---
 
 ## 5. The Pragmatic Option – MSL Setup: Network-Isolation-First
-
+carving one host into multiple “virtual cells”
 **“Don’t reinvent a control panel. Just detach the network from the physical LAN properly.”**
 
-- **Build speed**: Shell scripts take roughly 10–20 minutes to stand up the whole framework.
+- **Build speed**: Just run installer shell on Proxmox host. It takes roughly 10–20 minutes to setup your Proxmox host as multi-tenant box.
 - **Non-destructive**:
   - Works *next to* your existing VMs.
   - Creates up to 16 isolated tenant segments without touching existing workloads.
