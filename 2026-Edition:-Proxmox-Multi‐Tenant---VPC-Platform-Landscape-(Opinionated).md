@@ -85,6 +85,7 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 ## 5. The Pragmatic Option – MSL Setup: Network-Isolation-First
 
 carving one host into multiple “virtual cells”
+
 **“Don’t reinvent a control panel. Just detach the network from the physical LAN properly.”**
 
 - **Build speed**: Just run installer shell on Proxmox host. It takes roughly 10–20 minutes to setup your Proxmox host as multi-tenant box.
