@@ -45,7 +45,7 @@ This post classifies and organizes solutions for building multi-tenant environme
 
 **Heavy IaaS extensions that sell “Virtual Datacenters (VDCs)” on top of Proxmox.**
 
-- **Typical tools**: **MultiPortal** (Proxmox-centric, vCloud Director-style)
+- **Typical tools**: **[MultiPortal](https://multiportal.io/)** (Proxmox-centric, vCloud Director-style)
 - **Target**: Carriers and large MSPs
 - **Characteristics**:
   - Default three-tier model: `Service Provider → Reseller → Tenant`
@@ -62,7 +62,7 @@ This post classifies and organizes solutions for building multi-tenant environme
 
 **Multi-hypervisor monsters that treat the hypervisor as just another pluggable component.**
 
-- **Typical tools**: OpenNebula, Apache CloudStack
+- **Typical tools**: [OpenNebula](https://opennebula.io/), [Apache CloudStack](https://cloudstack.apache.org/)
 - **Target**: Large enterprise private clouds, carrier backends
 - **Characteristics**:
   - Provide their own SDN stack and automatically provision networks.
@@ -82,7 +82,7 @@ For 1–3 node on-prem setups, dev environments, and even “serious toys for gr
 
 ---
 
-## 5. The Pragmatic Option – MSL Setup: Network-Isolation-First
+## 5. The Pragmatic Option – [MSL Setup](https://www.zelogx.com/documents/readme/#quickstart): Network-Isolation-First
 
 carving one host into multiple “virtual cells”<br>
 
