@@ -12,7 +12,7 @@ This post classifies and organizes solutions for building multi-tenant environme
 
 **Heavyweight tools focused on “public cloud business” — charging, contracts, and customer lifecycle.**
 
-- **Typical tools**: [WHMCS](https://www.whmcs.com/) (+ Proxmox Module), HostBill, Blesta  
+- **Typical tools**: [WHMCS](https://www.whmcs.com/) (+ Proxmox Module), [HostBill](https://hostbillapp.com/), [Blesta](https://www.blesta.com/)
 - **Target**: Commercial VPS providers  
 - **Network requirements**: Core / spine / leaf switches at datacenter or carrier scale  
 - **Characteristics**:
