@@ -28,7 +28,7 @@ This post classifies and organizes solutions for building multi-tenant environme
 
 **Hide the native PVE GUI and expose a simplified VPS portal to end-users.**
 
-- **Typical tools**: Virtualizor, CloudCaptain, Proxmox VE Manager (various OSS projects)
+- **Typical tools**: [Virtualizor](https://www.virtualizor.com/), [CloudCaptain](https://cloudcaptain.sh/), Proxmox VE Manager (various OSS projects)
 - **Target**: Small-scale VPS providers, internal dev environments with self-service
 - **Network requirements**: Enterprise-grade L2/L3 switches
 - **Characteristics**:
