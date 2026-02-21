@@ -2,6 +2,9 @@
 
 The MSL Setup is architected with a **"Non-Destructive First"** philosophy. Every modification is scoped, audited, and fully reversible. This document outlines the precise boundaries of MSL's operations and our commitment to preserving your existing Proxmox VE configuration.
 
+**"Non-Destructive First"** philosophy is depicted as below.
+<img width="1019" height="527" alt="non destructive first" src="https://github.com/user-attachments/assets/ea4fe7d6-10e6-463a-a552-8c15cf6fab8c" />
+
 ## Logical Orchestration Flow
 MSL operates through a modular execution chain, ensuring state validation at every step.
 
