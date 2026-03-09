@@ -9,7 +9,7 @@ The MSL Setup is architected with a **"Non-Destructive First"** philosophy. Ever
 MSL operates through a modular execution chain, ensuring state validation at every step.
 
 ```text
-00_configNetwork.sh            $ AUtomated Network Configurator + .env Generation + SVG Mapping
+00_configNetwork.sh            $ Automated Network Configurator + .env Generation + SVG Mapping
 
 01_networkSetup.sh
 └─ 0102_setupNetwork.sh        # SDN/Firewall/Routing Provisioning + Atomic Backup/Restore
