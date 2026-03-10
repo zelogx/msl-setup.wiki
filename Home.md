@@ -13,6 +13,7 @@ of MSL Setup on existing Proxmox environments.
 ## 📌 Key Documents
 
 **English**
+- [Proxmox Multi-tenant Guide](./Proxmox-Multi%E2%80%90tenant-Guide)
 - [Environmental Integrity & System Impact Report (English)](./Environmental-Integrity-&-System-Impact-Report)
 - [Privacy & Data Integrity: The zelogx‐probe Protocol (English)](./Privacy-&-Data-Integrity:-The-zelogx%E2%80%90probe-Protocol)
 - [Optional: Skipping Automated VPN Setup](./Optional:-Skipping-Automated-VPN-Setup)
