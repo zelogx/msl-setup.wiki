@@ -44,7 +44,7 @@ apt install -y ipcalc jq zip
 apt install -y git
 git clone https://github.com/zelogx/msl-setup.git
 cd msl-setup
-./01_networkSetup.sh jp
+./00_configNetwork.sh
 ```
 
 At this point, the installation begins.
