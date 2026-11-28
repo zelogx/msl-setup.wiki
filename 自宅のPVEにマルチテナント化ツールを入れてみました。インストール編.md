@@ -183,7 +183,7 @@ Reddit r/Proxmox
 https://www.reddit.com/r/Proxmox/comments/1psu4cl/followup_perproject_proxmox_gui_access_over_vpn/
 
 > ちなみに漏れなくこのコマンドにもロールバック機能が実装されてます。
-> `./0203_setupSelfCarePortal.sh --restore`
+> `./0301_setupSelfCarePortal.sh --restore`
 > ただし、プールにVMが属していたり、VMのNICがvnetpjXXを使っていたりするとロールバック失敗になるので、全てのVMをプールから外しておく、VMのNICをvnetpjXXから、vmbr0などに変更しておけば、綺麗にロールバックが可能です。
 
 ## まとめ
