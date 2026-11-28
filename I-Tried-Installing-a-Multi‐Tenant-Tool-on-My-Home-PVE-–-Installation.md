@@ -235,7 +235,7 @@ In the Corporate edition, you can also install a self-care portal:
 >
 > This command also includes a rollback option:
 >
-> `./0203_setupSelfCarePortal.sh --restore`
+> `./0301_setupSelfCarePortal.sh --restore`
 >
 > Rollback may fail if VMs belong to pools or use `vnetpjXX`.  
 > To ensure clean rollback, remove VMs from pools and switch NICs back to `vmbr0`.
