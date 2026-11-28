@@ -1,4 +1,4 @@
-## I Tried Installing a Multi-Tenant Tool on My Home PVE – Install Edition
+## I Tried Installing a Multi-Tenant Tool on My Home PVE – Installation
 
 This time, I wanted to upgrade my home Proxmox environment (from 9.0.11 to 9.1.4),  
 so I first deployed PBS and backed up all containers and VMs.
@@ -54,8 +54,7 @@ Follow the diagrams and explanations displayed on the screen.
 
 ![qiita_jp.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4281571/f24ca495-bdaf-44d6-bf3f-1d3e672ba7dc.png)
 
-****On the screen, choose the mode (AUTO / CUSTOM) and the number of projects in a dialog, enter the ports, and press SAVE. In CUSTOM mode, use ←/→ to move to the right pane and edit the values.** In my case, AUTO with the proposed values was fine.**,  
-as the default values were acceptable.
+**On the screen, choose the mode (AUTO / CUSTOM) and the number of projects in a dialog, enter the ports, and press SAVE. In CUSTOM mode, use ←/→ to move to the right pane and edit the values.** In my case, AUTO with the proposed values was fine.
 
 One important note:  
 Make sure the final UDP port number you specify is actually available.
