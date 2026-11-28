@@ -54,7 +54,7 @@ Follow the diagrams and explanations displayed on the screen.
 
 ![qiita_jp.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4281571/f24ca495-bdaf-44d6-bf3f-1d3e672ba7dc.png)
 
-**In my case, I was able to proceed by simply pressing Enter for all prompts**,  
+****On the screen, choose the mode (AUTO / CUSTOM) and the number of projects in a dialog, enter the ports, and press SAVE. In CUSTOM mode, use ←/→ to move to the right pane and edit the values.** In my case, AUTO with the proposed values was fine.**,  
 as the default values were acceptable.
 
 One important note:  
@@ -116,6 +116,9 @@ Adding VPN pool route............ [OK]
 >
 > Since you can always revert to the original state if you do not like the result,  
 > the psychological barrier to trying this out is quite low.
+> Simply running `./01_networkSetup.sh` again also rolls back to the initial state automatically and rebuilds from there.
+
+> Note that once installed, 00_configNetwork.sh opens in reference mode and only shows the configured values. To change them, uninstall with 99_uninstall.sh and configure again (this also deletes the Pritunl VM).
 
 #### 2.3 Manual Router Configuration
 After the configuration completes, the process pauses and the following message appears:
