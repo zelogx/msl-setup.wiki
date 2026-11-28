@@ -173,7 +173,7 @@ Corporate版にはこのあとにセルフケアポータルのインストー�
 実行は以下のとおりなのですが｡｡｡｡｡
 
 ``` bash
-./0203_setupSelfCarePortal.sh en   # Language: en|jp (default en)
+./0301_setupSelfCarePortal.sh en   # Language: en|jp (default en)
 ```
 
 > そしてなんとなんと、Personalエディションでも自分でセルフケアポータルを手動で構築できてしまいます。その記事が以下です。
