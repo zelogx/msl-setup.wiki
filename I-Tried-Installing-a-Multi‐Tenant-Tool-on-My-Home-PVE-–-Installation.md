@@ -223,7 +223,7 @@ You will also need to assign a static IP address from the tenant’s subnet.
 In the Corporate edition, you can also install a self-care portal:
 
 ```bash
-./0203_setupSelfCarePortal.sh en   # Language: en|jp (default: en)
+./0301_setupSelfCarePortal.sh en   # Language: en|jp (default: en)
 ```
 
 > Surprisingly, even with the Personal edition,  
