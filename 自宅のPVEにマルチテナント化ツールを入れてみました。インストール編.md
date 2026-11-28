@@ -28,11 +28,10 @@ https://github.com/zelogx/msl-setup/blob/main/README_jp.md
 
 ``` bash
 apt update -y
-apt install -y ipcalc jq zip
-apt install -y git
+apt install -y git jq python3-urwid zip
 git clone https://github.com/zelogx/msl-setup.git
 cd msl-setup
-./01_networkSetup.sh jp
+./00_configNetwork.sh jp
 ```
 ここでインストールが始まります。
 
