@@ -40,8 +40,7 @@ Below is the actual procedure I followed.
 
 ```bash
 apt update -y
-apt install -y ipcalc jq zip
-apt install -y git
+apt install -y git jq python3-urwid zip
 git clone https://github.com/zelogx/msl-setup.git
 cd msl-setup
 ./00_configNetwork.sh
