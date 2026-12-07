@@ -20,6 +20,9 @@ of MSL Setup on existing Proxmox environments.
 - [2026 Edition: Proxmox Multi‐Tenant VPC Platform Landscape](https://github.com/zelogx/msl-setup/wiki/2026-Edition:-Proxmox-Multi%E2%80%90Tenant---VPC-Platform-Landscape-(Opinionated))
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Installation](https://github.com/zelogx/msl-setup/wiki/I-Tried-Installing-a-Multi%E2%80%90Tenant-Enabler-on-My-Home-PVE-%E2%80%93-Installation)
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Use-cases](./I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE:-Use-Cases)
+- [NetBird Prerequisites: Using DuckDNS](./NetBird-Prerequisites:-Using-DuckDNS)
+- [NetBird Prerequisites: Using Your Own Domain](./NetBird-Prerequisites:-Using-Your-Own-Domain)
+- [NetBird Prerequisites: Creating a Cloudflare API Token](./NetBird-Prerequisites:-Creating-a-Cloudflare-API-Token)
 
 **Japanese**
 - [Proxmox マルチテナントガイド](https://github.com/zelogx/msl-setup/wiki/Proxmox-%E3%83%9E%E3%83%AB%E3%83%81%E3%83%86%E3%83%8A%E3%83%B3%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89)
