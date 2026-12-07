@@ -13,7 +13,7 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 
 ログイン後の画面の **sub domain** の欄に好きな名前を入れて、**add domain** を押します（例 `example` と入れると `example.duckdns.org` になります）。
 
-**current ip** の欄は、そのままでかまいません。MSL Setup が、IPv4 と IPv6 のアドレスを 5 分ごとに自動で書き込みます。
+**current ip** の欄は、そのままでかまいません。MSL Setup が、アドレスを 5 分ごとに自動で書き込みます（IPv4 のポートフォワードを使う場合は IPv4 と IPv6、DS-Lite の場合は IPv6 だけ）。DS-Lite の場合、IPv4 のアドレスは MSL Setup が消します。
 
 管理者用の `admin.example.duckdns.org` も MSL Setup が使いますが、別に作る必要はありません（作ることもできません）。DuckDNS は、サブドメインの下の名前（`*.example.duckdns.org`）すべてに同じアドレスを返すためです。この点は独自ドメインと違います。
 
@@ -29,13 +29,14 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 MSL Setup の実行中に、作ったドメイン（例 `example.duckdns.org`）と、控えたトークンを入力します。
 
 MSL Setup が行うこと:
-- DuckDNS のアドレス（IPv4 と IPv6）の自動更新
+- DuckDNS のアドレスの自動更新（IPv4 のポートフォワードを使う場合は IPv4 と IPv6、DS-Lite の場合は IPv6 だけ）
 - Let's Encrypt の証明書（`example.duckdns.org` と `admin.example.duckdns.org`）の取得と自動更新
 
 トークンは NetBird CT の中に保存され、ホストのファイル、ログ、コマンドラインには残りません。
 
 ## 注意
 
+- サブドメインを作る前や、トークンが違う場合は、DuckDNS がエラー（`KO`）を返し、MSL Setup は止まります。
 - トークンを知っている人は、あなたの DuckDNS のすべてのサブドメインのアドレスを書き換えられます。他人に見せないでください。
 - MSL Setup で使うサブドメインを、ほかの用途（別の機器からの更新など）に使わないでください。MSL Setup の更新と食い違います。
 
@@ -54,7 +55,7 @@ DuckDNS の画面の右上（ログイン中のアカウントの横）にある
 
 ```
 sudo systemctl start msl-duckdns-update.service
-sudo journalctl -u msl-duckdns-update.service
+sudo journalctl -u msl-duckdns-update.service -n 5 --no-pager
 ```
 
 VPN サーバーをセットアップし直した場合は、そのときに入力したトークンで両方とも書き直されます。
