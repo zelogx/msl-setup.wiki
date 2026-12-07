@@ -2,7 +2,7 @@ MSL Setup の NetBird 版で、独自ドメインを使う場合の準備です�
 
 ## 用意するもの
 
-- NetBird 専用のホスト名（例 `netbird.example.com`）。ドメインそのもの（`example.com`）は使えません。管理者の端末では、この名前の下のすべての名前を NetBird の DNS で解決するため、ドメイン全体を使うとほかの名前が引けなくなります。管理者用に `admin.netbird.example.com` も使います
+- NetBird 専用のホスト名（例 `netbird.example.com`）。ドメインそのもの（`example.com`）は使わないでください。管理者の端末では、この名前の下のすべての名前を NetBird の DNS で解決するため、ドメイン全体を使うとほかの名前が引けなくなります。管理者用に `admin.netbird.example.com` も使います
 - 次のどちらか
   - **auto**: ドメインの DNS を Cloudflare で管理している場合。API トークンを用意します。DNS レコードと証明書は MSL Setup が用意します
   - **manual**: それ以外の場合。DNS レコードの登録と、証明書の用意をご自身で行います
