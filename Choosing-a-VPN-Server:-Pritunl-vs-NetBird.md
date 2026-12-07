@@ -14,7 +14,7 @@ The "Choosing a VPN server" table in the README is a summary of this page.
 | Client | OpenVPN / WireGuard client | NetBird app |
 | Ports forwarded on the router | UDP × number of PJs × 2 (16 for 8 PJs) | 1 TCP + 1 UDP (default 20051) |
 | Static route on the router | Two: `PJALL_CIDR` and `VPN_POOL` (shown at the end of `01_networkSetup.sh`) | Only one, to all PJs (PJALL_CIDR) |
-| Connections without IPv4 port forwarding (DS-Lite, etc.) | Not supported | Works over IPv6 (allow IPv6 traffic on the router) |
+| Connections without IPv4 port forwarding (DS-Lite, etc.) | Not supported | Works over IPv6 (allow IPv6 traffic on the router; clients need IPv6 too) |
 | Domain | Not needed | **Required** (DuckDNS (free) or your own domain) |
 | Certificate | Not needed | Obtained from Let's Encrypt and renewed automatically by MSL Setup (with DuckDNS / Cloudflare DNS). You can also use your own certificate, but you renew it yourself |
 | Preparation before running MSL Setup | Router settings | Router settings, domain, token or certificate, owner's email address |
@@ -36,7 +36,7 @@ The "Choosing a VPN server" table in the README is a summary of this page.
 - The default posture check is used only to keep users inside MainLAN from connecting through WireGuard. To restrict connections by OS version and so on, add posture checks in the NetBird dashboard.
 - Once the client is set up, the app manages the connection automatically.
 - Only one TCP and one UDP port are opened on the router. The number of ports stays the same as PJs increase.
-- Works over IPv6 on connections without IPv4 port forwarding, such as DS-Lite.
+- Works over IPv6 on connections without IPv4 port forwarding, such as DS-Lite (clients need IPv6 too).
 - Operating procedures (first steps, inviting users, updates, backups) are in the NetBird CT's notes.
 - However, a domain is required, and there is more to prepare before running MSL Setup than with Pritunl.
 
