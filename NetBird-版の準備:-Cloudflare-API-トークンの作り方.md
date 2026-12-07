@@ -13,12 +13,12 @@ Cloudflare の画面は変わることがあります。画面が下の説明と
 Cloudflare のダッシュボードの左側のメニューの下にある **Settings** を選びます。
 
 <!-- 画像: 01_cloudflare_settings.png -->
-<img width="2187" height="1188" alt="01_cloudflare_settings" src="https://github.com/user-attachments/assets/94485b6f-abd7-4a1c-b384-1f14c54af43f" />
+<img width="2187" alt="01_cloudflare_settings" src="https://github.com/user-attachments/assets/94485b6f-abd7-4a1c-b384-1f14c54af43f" />
 
 **Account API tokens** を選び、**Create token** を押します。
 
 <!-- 画像: 02_cloudflare_account_api_token.png -->
-<img width="2187" height="1188" alt="02_cloudflare_account_api_token" src="https://github.com/user-attachments/assets/88fe3760-fff6-43e6-b47f-6d9c906fbd67" />
+<img width="2187" alt="02_cloudflare_account_api_token" src="https://github.com/user-attachments/assets/88fe3760-fff6-43e6-b47f-6d9c906fbd67" />
 
 ## 2. テンプレート「Edit zone DNS」を選ぶ
 
@@ -27,12 +27,12 @@ Cloudflare のダッシュボードの左側のメニューの下にある **Set
 **Permission policies** の **View all templates** を押します。
 
 <!-- 画像: 03_cloudflare_create_api_token0.png -->
-<img width="2361" height="1715" alt="03_cloudflare_create_api_token0" src="https://github.com/user-attachments/assets/23f94f67-bb38-4192-80ec-e8c0f295788b" />
+<img width="2361" alt="03_cloudflare_create_api_token0" src="https://github.com/user-attachments/assets/23f94f67-bb38-4192-80ec-e8c0f295788b" />
 
 **Edit zone DNS**（1 permission）を選びます。
 
 <!-- 画像: 03_cloudflare_create_api_token0_select_template.png -->
-<img width="2361" height="1248" alt="03_cloudflare_create_api_token0_select_template" src="https://github.com/user-attachments/assets/adc1c7de-9f0a-4d9d-9e3a-53e8dfcbb258" />
+<img width="2361" alt="03_cloudflare_create_api_token0_select_template" src="https://github.com/user-attachments/assets/adc1c7de-9f0a-4d9d-9e3a-53e8dfcbb258" />
 
 ## 3. 対象のドメインを絞る
 
@@ -45,28 +45,29 @@ Cloudflare のダッシュボードの左側のメニューの下にある **Set
 ほかの権限は追加しないでください。
 
 <!-- 画像: 03_cloudflare_create_api_token0_specific_domain.png -->
-<img width="2361" height="1403" alt="03_cloudflare_create_api_token0_specific_domain" src="https://github.com/user-attachments/assets/faa24571-0673-4b6c-93fe-936e40526dd7" />
+<img width="2361" alt="03_cloudflare_create_api_token0_specific_domain" src="https://github.com/user-attachments/assets/faa24571-0673-4b6c-93fe-936e40526dd7" />
 
 ## 4. 有効期限などを確かめて、Review token を押す
 
 - **Permission policies** に「`<ドメイン>` in ... Account」「DNS Write」と表示されていることを確かめます。
 - **Token expiration** は **No expiration** を選びます。
   - MSL Setup はこのトークンを、証明書の自動更新と DNS レコードの自動更新に使い続けます。有効期限を付けると、期限が切れたときにこれらが止まります。
-- **Client IP address filtering** は、使わなくてかまいません。
+- **Client IP address filtering** は、使っても使わなくてもかまいません。
+  - 使うと、トークンが漏れたときに、許可したアドレス以外からは使えなくなります。
   - 使う場合は、NetBird CT がインターネットに出るときのアドレス（IPv4 ではルーターの公開 IPv4、IPv6 では CT のアドレスを含むプレフィックス）を許可してください。
-  - 公開 IPv4 や IPv6 のプレフィックスが変わる回線では、変わった時点でトークンが使えなくなり、DNS レコードの自動更新も止まります。アドレスが変わったときにこそ更新が必要になるので、アドレスが固定でない回線ではおすすめしません。
+  - 公開 IPv4 や IPv6 のプレフィックスが許可したアドレスから変わると、トークンが使えなくなり、DNS レコードと証明書の自動更新が止まります。その場合は、Cloudflare でトークンの許可するアドレスを直すか、トークンを作り直してください（下の「トークンを作り直したとき」を参照）。
 
 **Review token** を押します。
 
 <!-- 画像: 04_cloudflare_create_api_token1.png -->
-<img width="2361" height="1457" alt="04_cloudflare_create_api_token1" src="https://github.com/user-attachments/assets/d3cdc391-fb23-44e1-b0bf-8e4e593c2b25" />
+<img width="2361" alt="04_cloudflare_create_api_token1" src="https://github.com/user-attachments/assets/d3cdc391-fb23-44e1-b0bf-8e4e593c2b25" />
 
 ## 5. Create token を押す
 
 内容を確かめて、**Create token** を押します。
 
 <!-- 画像: 05_cloudflare_create_api_token_review.png -->
-<img width="2361" height="1457" alt="05_cloudflare_create_api_token_review" src="https://github.com/user-attachments/assets/444fc4a2-6318-42d6-a25f-665ac690a75a" />
+<img width="2361" alt="05_cloudflare_create_api_token_review" src="https://github.com/user-attachments/assets/444fc4a2-6318-42d6-a25f-665ac690a75a" />
 
 ## 6. トークンを控える
 
@@ -75,6 +76,18 @@ Cloudflare のダッシュボードの左側のメニューの下にある **Set
 控えたら **Done** を押します。
 
 <!-- 画像: 06_cloudflare_copy_token.png -->
-<img width="879" height="765" alt="06_cloudflare_copy_token" src="https://github.com/user-attachments/assets/1b7cfa28-bcae-4371-bb2e-97dbb259de37" />
+<img width="879" alt="06_cloudflare_copy_token" src="https://github.com/user-attachments/assets/1b7cfa28-bcae-4371-bb2e-97dbb259de37" />
 
-控えたトークンは、MSL Setup の実行中に入力します。自動更新に使うため、トークンは NetBird CT の中に保存されます（Proxmox ホスト側の MSL Setup の設定には保存されません）。トークンは他人に見せないでください。
+控えたトークンは、MSL Setup の実行中に入力します。トークンは NetBird CT の中に保存され、ホストのファイル、ログ、コマンドラインには残りません。トークンは他人に見せないでください。
+
+## トークンを作り直したとき
+
+トークンは、NetBird CT の `/etc/msl-netbird/cloudflare.ini` に保存されています（root だけが読めます）。中身は次の 1 行です。
+
+```
+dns_cloudflare_api_token = <トークン>
+```
+
+トークンを作り直したときは、CT に SSH でログインし、`sudo` でこのファイルの値を新しいトークンに書き換えてください。DNS レコードの自動更新と証明書の自動更新は、次の実行から新しいトークンを使います。サービスの再起動は要りません。
+
+VPN サーバーをセットアップし直した場合は、そのときに入力したトークンで書き直されます。
