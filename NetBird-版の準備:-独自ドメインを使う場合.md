@@ -1,3 +1,5 @@
+MSL Setup の NetBird 版で、独自ドメインを使う場合の準備です。DuckDNS（無料）を使う場合は [[NetBird 版の準備: DuckDNS を使う場合]] を参照してください。
+
 ## 用意するもの
 
 - 独自ドメインのホスト名（例 `netbird.example.com`）。管理者用に `admin.netbird.example.com` も使います
