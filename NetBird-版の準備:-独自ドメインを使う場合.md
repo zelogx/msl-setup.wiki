@@ -21,7 +21,7 @@ auto では、トークンを用意すれば DNS レコードの作業はあり�
 - 権限: **DNS Write**（テンプレート「Edit zone DNS」）だけで足ります。
 - 対象のゾーン: Specific zone で、使うドメインだけに絞ってください。
 - トークンは作成時の画面でしか表示されないので、控えておいてください。MSL Setup の実行時に入力します（入力した値は保存されません）。
-- 作り方は Cloudflare の公式ドキュメントを参照してください: [Create API token](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)
+- 作り方は [[NetBird 版の準備: Cloudflare API トークンの作り方]] を参照してください（Cloudflare の公式ドキュメント: [Create API token](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)）
 
 MSL Setup はこのトークンで、上の表の DNS レコードと、Let's Encrypt の証明書の取得・更新（`_acme-challenge` の TXT レコードを一時的に作って消す）を行います。それ以外の Cloudflare の設定は変えません。
 
