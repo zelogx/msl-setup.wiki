@@ -25,7 +25,7 @@ auto では、トークンを用意すれば DNS レコードの作業はあり�
 ## auto: Cloudflare の API トークン
 
 - 権限: **DNS Write**（テンプレート「Edit zone DNS」）だけで足ります。
-- 対象のゾーン: Specific zone で、使うドメインだけに絞ってください。
+- 対象: Specified Domains で、使うドメインだけに絞ってください。
 - トークンは MSL Setup の実行時に入力します。トークンは NetBird CT の中に保存され（root だけが読めます）、DNS レコードと証明書の更新に使い続けます。PVE ホストには残りません。作成時の画面でしか表示されないので、控えておいてください。
 - 作り方は [[NetBird 版の準備: Cloudflare API トークンの作り方]] を参照してください（Cloudflare の公式ドキュメント: [Create API token](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)）
 
