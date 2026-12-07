@@ -20,6 +20,7 @@ of MSL Setup on existing Proxmox environments.
 - [2026 Edition: Proxmox Multi‐Tenant VPC Platform Landscape](https://github.com/zelogx/msl-setup/wiki/2026-Edition:-Proxmox-Multi%E2%80%90Tenant---VPC-Platform-Landscape-(Opinionated))
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Installation](https://github.com/zelogx/msl-setup/wiki/I-Tried-Installing-a-Multi%E2%80%90Tenant-Enabler-on-My-Home-PVE-%E2%80%93-Installation)
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Use-cases](./I-Tried-Installing-a-Multi%E2%80%90Tenant-Tool-on-My-Home-PVE:-Use-Cases)
+- [Choosing a VPN Server: Pritunl vs NetBird](./Choosing-a-VPN-Server:-Pritunl-vs-NetBird)
 - [NetBird Prerequisites: Using DuckDNS](./NetBird-Prerequisites:-Using-DuckDNS)
 - [NetBird Prerequisites: Using Your Own Domain](./NetBird-Prerequisites:-Using-Your-Own-Domain)
 - [NetBird Prerequisites: Creating a Cloudflare API Token](./NetBird-Prerequisites:-Creating-a-Cloudflare-API-Token)
