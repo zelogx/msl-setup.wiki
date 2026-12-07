@@ -7,6 +7,7 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 [DuckDNS](https://www.duckdns.org/) を開き、画面の右上のいずれかのアカウント（Google、GitHub など）でログインします。
 
 <!-- 画像: 01_duckdns_signin.png -->
+<img alt="01_duckdns_signin" src="https://github.com/user-attachments/assets/85e59c38-904e-4c34-8353-bc18fd515ba5" />
 
 ## 2. サブドメインを作る
 
@@ -21,6 +22,7 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 ログイン後の画面の **token** の欄に表示されている文字列を控えます。
 
 <!-- 画像: 02_duckdns_token.png -->
+<img alt="02_duckdns_token" src="https://github.com/user-attachments/assets/5c82c356-5970-4709-9723-cfccaa57af52" />
 
 ## 4. MSL Setup の実行時に入力する
 
