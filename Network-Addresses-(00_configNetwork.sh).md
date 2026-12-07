@@ -65,7 +65,7 @@ The values in the figure below are examples (the figure shows the Pritunl editio
   - 1024–65535.
 
 > **Note:** Some routers limit the number of port-forwarding entries (32 on a Buffalo router). With the Pritunl edition, keep this limit in mind when you choose (e).
-> If you use IPoE with ND proxy, MAP-E, DS-Lite and so on, the ports you can use may be limited: check in advance. On a line without IPv4 port forwarding (such as DS-Lite), the NetBird edition can be used over IPv6.
+> If you use IPoE with ND proxy, MAP-E, DS-Lite and so on, the ports you can use may be limited: check in advance. On a line without IPv4 port forwarding (such as DS-Lite), the NetBird edition can be used over IPv6 (clients need IPv6 too).
 
 ## (j) DNS servers (e.g. `192.168.77.254`, `1.1.1.1`)
 - The DNS servers of the VPN server (the Pritunl VM or the NetBird CT). When a DNS server has a private IP address, the project VMs are allowed to reach it (TCP/UDP 53).
