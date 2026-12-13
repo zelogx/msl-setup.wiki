@@ -12,7 +12,7 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 ## 2. サブドメインを作る
 
 ログイン後の画面の **sub domain** の欄に好きな名前を入れて、**add domain** を押します（例 `example` と入れると `example.duckdns.org` になります）。
-<img alt="03_duckdns_subdomain" src="https://github.com/user-attachments/assets/be4aac72-7315-49ee-87c7-64fbc610e48e" />
+<img alt="03_duckdns_subdomain" src="https://github.com/user-attachments/assets/786c31df-482a-4841-aaea-ae7e0a13d8ad" />
 
 **current ip** の欄は、そのままでかまいません。MSL Setup が、アドレスを 5 分ごとに自動で書き込みます（IPv4 のポートフォワードを使う場合は IPv4 と IPv6、DS-Lite の場合は IPv6 だけ）。DS-Lite の場合、IPv4 のアドレスは MSL Setup が消します。
 
