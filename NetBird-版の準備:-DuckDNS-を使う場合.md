@@ -21,7 +21,7 @@ MSL Setup の NetBird 版で、DuckDNS（無料）のドメインを使う場合
 ログイン後の画面の **token** の欄に表示されている文字列を控えます。
 
 <!-- 画像: 02_duckdns_token.png -->
-<img alt="02_duckdns_token" src="https://github.com/user-attachments/assets/5c82c356-5970-4709-9723-cfccaa57af52" />
+<img alt="02_duckdns_token" src="https://github.com/user-attachments/assets/c3bc7aac-49ad-43bf-926f-cc99cf42fd15" />
 
 ## 4. MSL Setup の実行時に入力する
 
