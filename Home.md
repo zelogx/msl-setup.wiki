@@ -15,7 +15,7 @@ of MSL Setup on existing Proxmox environments.
 **English**
 - [Proxmox Multi-tenant Guide](./Proxmox-Multi%E2%80%90tenant-Guide)
 - [Environmental Integrity & System Impact Report (English)](./Environmental-Integrity-&-System-Impact-Report)
-- [Privacy & Data Integrity: The zelogx‐probe Protocol (English)](./Privacy-&-Data-Integrity:-The-zelogx%E2%80%90probe-Protocol)
+- [Data sent During Setup (Zelogs-probe)](https://github.com/zelogx/msl-setup/wiki/Data-Sent-During-Setup-(zelogx%E2%80%90probe))
 - [Optional: Skipping Automated VPN Setup](./Optional:-Skipping-Automated-VPN-Setup)
 - [2026 Edition: Proxmox Multi‐Tenant VPC Platform Landscape](https://github.com/zelogx/msl-setup/wiki/2026-Edition:-Proxmox-Multi%E2%80%90Tenant---VPC-Platform-Landscape-(Opinionated))
 - [I Tried Installing a Multi-Tenant Enabler on My Home PVE - Installation](https://github.com/zelogx/msl-setup/wiki/I-Tried-Installing-a-Multi%E2%80%90Tenant-Enabler-on-My-Home-PVE-%E2%80%93-Installation)
