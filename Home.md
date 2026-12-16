@@ -27,7 +27,7 @@ of MSL Setup on existing Proxmox environments.
 - [NetBird Prerequisites: Using DuckDNS](./NetBird-Prerequisites:-Using-DuckDNS)
 - [NetBird Prerequisites: Using Your Own Domain](./NetBird-Prerequisites:-Using-Your-Own-Domain)
 - [NetBird Prerequisites: Creating a Cloudflare API Token](./NetBird-Prerequisites:-Creating-a-Cloudflare-API-Token)
-- [Upgrading from an Older Version (MSL Migration Helper)](./Upgrading-from-an-Older-Version-(MSL-Migration-Helper,-beta))
+- [Upgrading from an Older Version (MSL Migration Helper Beta)](./Upgrading-from-an-Older-Version-(MSL-Migration-Helper-beta))
 
 **Japanese**
 - [Proxmox マルチテナントガイド](./Proxmox-マルチテナントガイド)
