@@ -41,7 +41,7 @@ of MSL Setup on existing Proxmox environments.
 - [VPN サーバーの選び方: Pritunl 版と NetBird 版の比較](./VPN-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9:-Pritunl-%E7%89%88%E3%81%A8-NetBird-%E7%89%88%E3%81%AE%E6%AF%94%E8%BC%83)
 - [NetBird 版の準備: DuckDNS を使う場合](./NetBird-%E7%89%88%E3%81%AE%E6%BA%96%E5%82%99:-DuckDNS-%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88)
 - [NetBird 版の準備: 独自ドメインを使う場合](./NetBird-%E7%89%88%E3%81%AE%E6%BA%96%E5%82%99:-%E7%8B%AC%E8%87%AA%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88)
-- [NetBird 版の準備: Cloudflare API トークンの作り方](./NetBird-%E7%89%88%E3%81%AE%E6%BA%96%E5%82%99:-Cloudflare-API-%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
+- [NetBird 版の準備: Cloudflare API トークンの作り方](./NetBird-版の準備:-Cloudflare-API-トークンの作り方)
 - [旧版からのアップグレード（MSL migration helper β）](./旧版からのアップグレード（MSL-migration-helper-β）)
 ---
 
