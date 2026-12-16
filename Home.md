@@ -31,7 +31,7 @@ of MSL Setup on existing Proxmox environments.
 **Japanese**
 - [Proxmox マルチテナントガイド](https://github.com/zelogx/msl-setup/wiki/Proxmox-%E3%83%9E%E3%83%AB%E3%83%81%E3%83%86%E3%83%8A%E3%83%B3%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89)
 - [既存環境への影響について（日本語）](./既存環境への影響について)
-- [送信される情報について（日本語）](./送信される情報について)
+- [送信される情報について（日本語）](https://github.com/zelogx/msl-setup/wiki/%E9%80%81%E4%BF%A1%E3%81%95%E3%82%8C%E3%82%8B%E6%83%85%E5%A0%B1%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88zelogx%E2%80%90probe%EF%BC%89)
 - [Multi-tenant EnablerをProxmoxに入れてみた話。インストール編（日本語）](./%E8%87%AA%E5%AE%85%E3%81%AEPVE%E3%81%AB%E3%83%9E%E3%83%AB%E3%83%81%E3%83%86%E3%83%8A%E3%83%B3%E3%83%88%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E7%B7%A8)
 - [Multi-tenant EnablerをProxmoxに入れてみた話。使い道編](./%E8%87%AA%E5%AE%85%E3%81%AEPVE%E3%81%AB%E3%83%9E%E3%83%AB%E3%83%81%E3%83%86%E3%83%8A%E3%83%B3%E3%83%88%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%BD%BF%E3%81%84%E9%81%93%E7%B7%A8)
 - [ネットワークアドレスの設定（00_configNetwork.sh）](./%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AE%E8%A8%AD%E5%AE%9A%EF%BC%8800_configNetwork.sh%EF%BC%89)
