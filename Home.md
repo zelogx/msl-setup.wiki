@@ -40,6 +40,7 @@ of MSL Setup on existing Proxmox environments.
 - [セキュリティと設計上の選択（FAQ）](./セキュリティと設計上の選択（FAQ）)
 - [拡張ポイント: ユーザーフック（msl-gw-hook.local.sh）](./拡張ポイント:-ユーザーフック（msl‐gw‐hook.local.sh）)
 - [VPN サーバーの選び方: Pritunl 版と NetBird 版の比較](./VPN-サーバーの選び方:-Pritunl-版と-NetBird-版の比較)
+- [NetBird 版の事前準備](./NetBird-%E7%89%88%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 - [NetBird 版の準備: DuckDNS を使う場合](./NetBird-版の準備:-DuckDNS-を使う場合)
 - [NetBird 版の準備: 独自ドメインを使う場合](./NetBird-版の準備:-独自ドメインを使う場合)
 - [NetBird 版の準備: Cloudflare API トークンの作り方](./NetBird-版の準備:-Cloudflare-API-トークンの作り方)
