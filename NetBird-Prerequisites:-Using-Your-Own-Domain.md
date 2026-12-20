@@ -42,7 +42,7 @@ With this token, MSL Setup writes the DNS records in the table above and obtains
 
 1. Put the certificate (PEM, including the intermediate certificates) and the private key (PEM, not encrypted) in files on the PVE host. Use one certificate valid for both `<hostname>` and `admin.<hostname>` (both names in the SAN, or `<hostname>` and `*.<hostname>`).
 2. In `02_vpnSetup.sh`, answer `manual` to "Certificate [auto/manual]", then enter the paths of the certificate and key files.
-3. MSL Setup checks that the key matches the certificate, that it is valid for both names and that it has not expired, then copies them to the NetBird CT. If a check fails, it stops without changing anything.
+3. MSL Setup checks that the key matches the certificate, that it is valid for both names and that it has not expired, then copies them to the NetBird CT. If a check fails, the reason is shown and you enter the paths again (nothing has been changed at that point). A warning is shown if the certificate expires soon or does not include the intermediate certificates.
 - The paths are not saved. When you run `02_vpnSetup.sh` again, enter them again (give the files of the current certificate).
 
 ## Manual: renewing the certificate
