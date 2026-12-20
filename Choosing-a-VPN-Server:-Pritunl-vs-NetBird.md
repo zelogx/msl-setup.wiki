@@ -13,7 +13,6 @@ The "Choosing a VPN server" table in the README is a summary of this page.
 | Management UI exposure | Not exposed. However, WireGuard connections require exposing the web console to the internet (OpenVPN works without exposing it) | The management API and the administrator dashboard (`admin.<domain>`) are not exposed (NetBird's Private Management Plane setup). Only the pages needed to accept invitations and sign in are reachable from outside |
 | Client | OpenVPN / WireGuard client | NetBird app |
 | Ports forwarded on the router | UDP × number of PJs × 2 (16 for 8 PJs) | 1 TCP + 1 UDP (default 20051) |
-| Static route on the router | Two: `PJALL_CIDR` and `VPN_POOL` (shown at the end of `01_networkSetup.sh`) | Only one, to all PJs (PJALL_CIDR) |
 | Connections without IPv4 port forwarding (DS-Lite, etc.) | Not supported | Works over IPv6 (allow IPv6 traffic on the router; clients need IPv6 too) |
 | Domain | Not needed | **Required** (DuckDNS (free) or your own domain) |
 | Certificate | Not needed | Obtained from Let's Encrypt and renewed automatically by MSL Setup (with DuckDNS / Cloudflare DNS). You can also use your own certificate, but you renew it yourself |
