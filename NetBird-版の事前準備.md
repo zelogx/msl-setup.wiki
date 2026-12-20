@@ -72,4 +72,4 @@ DNS レコードの登録は、回線によって時期が違います（DNS の
 - 秘密鍵は PEM 形式で、暗号化されていないこと
 - 有効期限が切れていないこと
 
-詳細は wiki の manual 方式をご確認ください: [日本語](https://github.com/zelogx/msl-setup/wiki/NetBird-%E7%89%88%E3%81%AE%E6%BA%96%E5%82%99:-%E7%8B%AC%E8%87%AA%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88) / [English](https://github.com/zelogx/msl-setup/wiki/NetBird-Prerequisites:-Using-Your-Own-Domain)
+さらに詳しい手順（auto 方式との違いなど）は wiki の manual 方式をご確認ください: [日本語](https://github.com/zelogx/msl-setup/wiki/NetBird-%E7%89%88%E3%81%AE%E6%BA%96%E5%82%99:-%E7%8B%AC%E8%87%AA%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88) / [English](https://github.com/zelogx/msl-setup/wiki/NetBird-Prerequisites:-Using-Your-Own-Domain)
