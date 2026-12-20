@@ -13,7 +13,6 @@ README の「VPN サーバーの選び方」の表は、このページの要約
 | 管理画面の公開 | 公開しません。ただし、WireGuard で接続するには Web コンソールをインターネットに公開する必要があります（OpenVPN は公開せずに使えます） | 管理用の API と管理者用のダッシュボード（`admin.<ドメイン>`）は公開しません（NetBird の Private Management Plane 構成）。外から開けるのは、招待の受諾とログインに要る画面だけです |
 | クライアント | OpenVPN / WireGuard クライアント | NetBird アプリ |
 | ルーターで転送するポート | UDP × PJ 数 × 2（PJ 数 8 なら 16 個） | TCP 1 個 + UDP 1 個（既定 20051） |
-| ルーターの static route | `PJALL_CIDR` と `VPN_POOL` の 2 本（`01_networkSetup.sh` の最後に案内が出ます） | PJ 全体（PJALL_CIDR）への 1 本だけ |
 | IPv4 のポートフォワードができない回線（DS-Lite など） | 使えません | IPv6 で使えます（ルーターで IPv6 の通信を許可します。クライアントにも IPv6 が必要です） |
 | ドメイン | 不要 | **必須**（DuckDNS（無料）、または独自ドメイン） |
 | 証明書 | 不要 | MSL Setup が Let's Encrypt で自動で取得し、更新も自動で設定します（DuckDNS / Cloudflare DNS の場合）。自分で用意した証明書も使えますが、更新はご自身で行ってください |
