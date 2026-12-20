@@ -37,3 +37,8 @@ With this token, MSL Setup writes the DNS records in the table above and obtains
 - With auto, if the same name has a CNAME record, MSL Setup shows a message and stops. Delete the CNAME before running.
 - Do not turn on the proxy (orange cloud) for the records MSL Setup created. Connections would fail.
 - Uninstalling does not delete the DNS records. Delete them yourself when you no longer need them.
+
+## Manual: renewing the certificate
+
+- Replace the certificate and key with new ones before it expires. The expiry date and the steps (commands) are in the notes of the NetBird CT in the Proxmox GUI.
+- When fewer than 20 days are left, the daily check (`mslnb check`, `mslnb status`) shows a warning.
