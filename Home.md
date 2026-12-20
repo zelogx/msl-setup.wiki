@@ -24,7 +24,7 @@ of MSL Setup on existing Proxmox environments.
 - [Security and Design Choices (FAQ)](./Security-and-Design-Choices-(FAQ))
 - [Extension Point: User Hook (msl-gw-hook.local.sh)](./Extension-Point:-User-Hook-(msl%E2%80%90gw%E2%80%90hook.local.sh))
 - [Choosing a VPN Server: Pritunl vs NetBird](./Choosing-a-VPN-Server:-Pritunl-vs-NetBird)
-- [NetBird Prerequisites](https://github.com/zelogx/msl-setup/wiki/NetBird-Prerequisites)
+- [NetBird Prerequisites](./NetBird-Prerequisites)
 - [NetBird Prerequisites: Using DuckDNS](./NetBird-Prerequisites:-Using-DuckDNS)
 - [NetBird Prerequisites: Using Your Own Domain](./NetBird-Prerequisites:-Using-Your-Own-Domain)
 - [NetBird Prerequisites: Creating a Cloudflare API Token](./NetBird-Prerequisites:-Creating-a-Cloudflare-API-Token)
